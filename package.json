@@ -1,6 +1,6 @@
 {
   "name": "chart-term",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "High-fidelity inline terminal charts, sparklines, line plots, and bar graphs with Unicode Braille, box-drawing axes, and 24-bit Truecolor gradients across macOS, Linux, Windows, PowerShell, Bash, and Zsh.",
   "keywords": [
     "chart",
@@ -54,9 +54,6 @@
     "release:patch": "npm version patch && git push origin main --follow-tags",
     "release:minor": "npm version minor && git push origin main --follow-tags",
     "release:major": "npm version major && git push origin main --follow-tags"
-  },
-  "dependencies": {
-    "commander": "^12.1.0"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
